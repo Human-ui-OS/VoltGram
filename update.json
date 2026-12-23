@@ -1,0 +1,7 @@
+{
+  "packageName": "com.voltgram.messenger",
+  "versionCode": 73035,
+  "versionName": "13.2.2",
+  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.2.0-alpha",
+  "notes": "VoltGram Performance, custom navigation, photo quality settings, new icons and localization."
+}
