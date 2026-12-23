@@ -1,0 +1,7 @@
+{
+  "packageName": "com.voltgram.messenger",
+  "versionCode": 73046,
+  "versionName": "OTA UI TEST",
+  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases",
+  "notes": "Тест нового диалога и плавающей кнопки VoltGram."
+}
