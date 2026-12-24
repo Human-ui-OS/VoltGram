@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionName": "0.5.0 Alpha",
-  "versionCode": 73065,
-  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.5.0-alpha",
-  "apkUrl": "https://github.com/Human-ui-OS/VoltGram/releases/download/v0.5.0-alpha/VoltGram-arm64-v0.5.0-alpha.apk",
-  "sha256": "32f048e7c681bea3a287820cf0c2144dc72bbf54069df47f3e4ebf77b425055d",
-  "notes": "VoltGram 0.5.0 Alpha (ARM64)"
+  "versionName": "0.6.0 Alpha",
+  "versionCode": 73075,
+  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.6.0-alpha",
+  "apkUrl": "https://github.com/Human-ui-OS/VoltGram/releases/download/v0.6.0-alpha/VoltGram-arm64-v0.6.0-alpha.apk",
+  "sha256": "fcb0c0353ff411d8ceecb26243aaa43902542ed8b761750e1d42e694d83f9389",
+  "notes": "VoltGram 0.6.0 Alpha (ARM64)"
 }
