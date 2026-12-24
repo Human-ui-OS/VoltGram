@@ -1,9 +1,9 @@
 {
   "packageName": "com.voltgram.messenger",
-  "versionCode": 73055,
-  "versionName": "13.2.2",
-  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.4.0-alpha",
-  "apkUrl": "https://github.com/Human-ui-OS/VoltGram/releases/download/v0.4.0-alpha/VoltGram-arm64-v0.4.0-alpha.apk",
-  "sha256": "4a57c352b895be393b778997a466383a625b8807dbaf67c6bfc457547f096ba4",
-  "notes": "Новый диалог OTA, плавающая кнопка обновления и улучшенное управление загрузками."
+  "versionName": "0.5.0 Alpha",
+  "versionCode": 73065,
+  "releaseUrl": "https://github.com/Human-ui-OS/VoltGram/releases/tag/v0.5.0-alpha",
+  "apkUrl": "https://github.com/Human-ui-OS/VoltGram/releases/download/v0.5.0-alpha/VoltGram-arm64-v0.5.0-alpha.apk",
+  "sha256": "32f048e7c681bea3a287820cf0c2144dc72bbf54069df47f3e4ebf77b425055d",
+  "notes": "VoltGram 0.5.0 Alpha (ARM64)"
 }
